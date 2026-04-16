@@ -1,0 +1,95 @@
+# Angular Conventional Commits Configuration
+# https://github.com/angular/angular/blob/master/CONTRIBUTING.md#commit
+# With gitmoji support enabled
+
+[commit]
+subject_max_length = 100
+use_emojis = true
+
+[commit.types.feat]
+emoji = "✨"
+description = "A new feature"
+bump = "Minor"
+section = "Features"
+
+[commit.types.fix]
+emoji = "🐛"
+description = "A bug fix"
+bump = "Patch"
+section = "Bug Fixes"
+
+[commit.types.docs]
+emoji = "📚"
+description = "Documentation only changes"
+bump = "Patch"
+section = "Documentation"
+
+[commit.types.style]
+emoji = "🎨"
+description = "Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)"
+bump = "Patch"
+section = "Code Style"
+
+[commit.types.refactor]
+emoji = "♻️"
+description = "A code change that neither fixes a bug nor adds a feature"
+bump = "Patch"
+section = "Code Refactoring"
+
+[commit.types.perf]
+emoji = "⚡"
+description = "A code change that improves performance"
+bump = "Minor"
+section = "Performance"
+
+[commit.types.test]
+emoji = "✅"
+description = "Adding missing tests or correcting existing tests"
+bump = "Patch"
+section = "Tests"
+
+[commit.types.chore]
+emoji = "🔧"
+description = "Changes to the build process, dependencies, tools, or auxiliary files"
+bump = "Patch"
+section = "Chores"
+
+[commit.types.ci]
+emoji = "🔧"
+description = "Changes to CI/CD configuration"
+bump = "Patch"
+section = "CI/CD"
+
+[commit.scopes]
+mode = "optional"
+restrict_to_defined = false
+
+[commit.breaking]
+require_header = false
+require_footer = false
+footer_key = "BREAKING CHANGE"
+
+[versioning]
+tag_prefix = "v"
+
+[changelog]
+output = "CHANGELOG.md"
+format = "markdown"
+
+[changelog.layout]
+group_by = ["type"]
+section_order = [
+    "feat",
+    "fix",
+    "docs",
+    "style",
+    "refactor",
+    "perf",
+    "test",
+    "chore",
+    "ci",
+]
+show_scope = true
+show_empty_sections = false
+show_empty_scopes = false
+misc_section = "Miscellaneous"

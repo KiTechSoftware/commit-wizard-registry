@@ -1,0 +1,42 @@
+# Commit Wizard Registry Configuration
+# Default config for flat usage (without sections)
+
+[commit]
+subject_max_length = 100
+use_emojis = false
+
+[commit.types.feat]
+emoji = "✨"
+description = "A new feature"
+bump = "Minor"
+section = "Features"
+
+[commit.types.fix]
+emoji = "🐛"
+description = "A bug fix"
+bump = "Patch"
+section = "Bug Fixes"
+
+[commit.scopes]
+mode = "optional"
+restrict_to_defined = false
+
+[commit.breaking]
+require_header = false
+require_footer = false
+footer_key = "BREAKING CHANGE"
+
+[versioning]
+tag_prefix = "v"
+
+[changelog]
+output = "CHANGELOG.md"
+format = "markdown"
+
+[changelog.layout]
+group_by = ["type"]
+section_order = ["feat", "fix"]
+show_scope = true
+show_empty_sections = false
+show_empty_scopes = false
+misc_section = "Other Changes"
