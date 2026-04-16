@@ -19,14 +19,14 @@ bump = "Patch"
 section = "Bug Fixes"
 
 [commit.types.docs]
-emoji = "📚"
+emoji = "📝"
 description = "Documentation only changes"
 bump = "Patch"
 section = "Documentation"
 
 [commit.types.style]
 emoji = "🎨"
-description = "Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)"
+description = "Changes that do not affect the meaning of the code"
 bump = "Patch"
 section = "Code Style"
 
@@ -37,7 +37,7 @@ bump = "Patch"
 section = "Code Refactoring"
 
 [commit.types.perf]
-emoji = "⚡"
+emoji = "⚡️"
 description = "A code change that improves performance"
 bump = "Minor"
 section = "Performance"
@@ -48,17 +48,29 @@ description = "Adding missing tests or correcting existing tests"
 bump = "Patch"
 section = "Tests"
 
+[commit.types.build]
+emoji = "📦"
+description = "Changes that affect the build system or external dependencies"
+bump = "Patch"
+section = "Build System"
+
+[commit.types.ci]
+emoji = "👷"
+description = "Changes to CI configuration files and scripts"
+bump = "Patch"
+section = "CI"
+
 [commit.types.chore]
 emoji = "🔧"
-description = "Changes to the build process, dependencies, tools, or auxiliary files"
+description = "Other changes that don't modify src or test files"
 bump = "Patch"
 section = "Chores"
 
-[commit.types.ci]
-emoji = "🔧"
-description = "Changes to CI/CD configuration"
+[commit.types.revert]
+emoji = "⏪️"
+description = "Reverts a previous commit"
 bump = "Patch"
-section = "CI/CD"
+section = "Reverts"
 
 [commit.scopes]
 mode = "optional"
@@ -86,8 +98,10 @@ section_order = [
     "refactor",
     "perf",
     "test",
-    "chore",
+    "build",
     "ci",
+    "chore",
+    "revert",
 ]
 show_scope = true
 show_empty_sections = false

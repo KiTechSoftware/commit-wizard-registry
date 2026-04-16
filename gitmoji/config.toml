@@ -1,10 +1,10 @@
-# Angular Conventional Commits Configuration
-# https://github.com/angular/angular/blob/master/CONTRIBUTING.md#commit
-# With gitmoji support enabled
+# Gitmoji with Conventional Commits
 
 [commit]
-subject_max_length = 100
+subject_max_length = 60
 use_emojis = true
+
+# Core
 
 [commit.types.feat]
 emoji = "✨"
@@ -16,49 +16,430 @@ section = "Features"
 emoji = "🐛"
 description = "A bug fix"
 bump = "Patch"
-section = "Bug Fixes"
+section = "Fixes"
 
-[commit.types.docs]
-emoji = "📚"
-description = "Documentation only changes"
+[commit.types.hotfix]
+emoji = "🚑️"
+description = "A critical production fix"
 bump = "Patch"
-section = "Documentation"
+section = "Fixes"
 
-[commit.types.style]
-emoji = "🎨"
-description = "Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc)"
-bump = "Patch"
-section = "Code Style"
+[commit.types.break]
+emoji = "💥"
+description = "A breaking change"
+bump = "Major"
+section = "Breaking Changes"
 
 [commit.types.refactor]
 emoji = "♻️"
-description = "A code change that neither fixes a bug nor adds a feature"
+description = "A code change that improves structure without changing behavior"
 bump = "Patch"
-section = "Code Refactoring"
+section = "Engineering"
+
+[commit.types.fmt]
+emoji = "🎨"
+description = "Code formatting or stylistic cleanup"
+bump = "Patch"
+section = "Engineering"
 
 [commit.types.perf]
-emoji = "⚡"
-description = "A code change that improves performance"
+emoji = "⚡️"
+description = "A performance improvement"
 bump = "Minor"
-section = "Performance"
+section = "Engineering"
+
+[commit.types.remove]
+emoji = "🔥"
+description = "Removal of code, files, or other dead artifacts"
+bump = "Patch"
+section = "Engineering"
+
+[commit.types.move]
+emoji = "🚚"
+description = "Move or rename files, folders, or symbols"
+bump = "Patch"
+section = "Engineering"
+
+[commit.types.arch]
+emoji = "🏗️"
+description = "Architecture or design boundary changes"
+bump = "Patch"
+section = "Engineering"
+
+[commit.types.infra]
+emoji = "🧱"
+description = "Infrastructure or environment changes"
+bump = "Patch"
+section = "Engineering"
+
+[commit.types.async]
+emoji = "🧵"
+description = "Concurrency, async, or multithreading changes"
+bump = "Patch"
+section = "Engineering"
+
+[commit.types.valid]
+emoji = "🦺"
+description = "Validation and defensive checks"
+bump = "Patch"
+section = "Engineering"
+
+# Documentation / Text
+
+[commit.types.docs]
+emoji = "📝"
+description = "Documentation changes"
+bump = "Patch"
+section = "Documentation"
+
+[commit.types.text]
+emoji = "💬"
+description = "User-facing text, messages, or literals"
+bump = "Patch"
+section = "Documentation"
+
+[commit.types.typo]
+emoji = "✏️"
+description = "Typo fixes"
+bump = "Patch"
+section = "Documentation"
+
+[commit.types.notes]
+emoji = "💡"
+description = "Code comments or internal notes"
+bump = "Patch"
+section = "Documentation"
+
+# UI / UX
+
+[commit.types.ui]
+emoji = "💄"
+description = "Visual or UI styling updates"
+bump = "Patch"
+section = "User Experience"
+
+[commit.types.mobile]
+emoji = "📱"
+description = "Mobile or responsive design changes"
+bump = "Patch"
+section = "User Experience"
+
+[commit.types.a11y]
+emoji = "♿️"
+description = "Accessibility improvements"
+bump = "Patch"
+section = "User Experience"
+
+[commit.types.motion]
+emoji = "💫"
+description = "Animations or transitions"
+bump = "Patch"
+section = "User Experience"
+
+[commit.types.snap]
+emoji = "📸"
+description = "Snapshot updates"
+bump = "Patch"
+section = "User Experience"
+
+# Quality
 
 [commit.types.test]
 emoji = "✅"
-description = "Adding missing tests or correcting existing tests"
+description = "Add or update tests"
 bump = "Patch"
-section = "Tests"
+section = "Quality"
 
-[commit.types.chore]
-emoji = "🔧"
-description = "Changes to the build process, dependencies, tools, or auxiliary files"
+[commit.types.repro]
+emoji = "🧪"
+description = "Add a failing test or reproduction case"
 bump = "Patch"
-section = "Chores"
+section = "Quality"
+
+[commit.types.lint]
+emoji = "🚨"
+description = "Lint, warnings, or static analysis cleanup"
+bump = "Patch"
+section = "Quality"
+
+[commit.types.errors]
+emoji = "🥅"
+description = "Error handling improvements"
+bump = "Patch"
+section = "Quality"
+
+# Delivery
+
+[commit.types.deploy]
+emoji = "🚀"
+description = "Deployment changes"
+bump = "Patch"
+section = "Delivery"
+
+[commit.types.init]
+emoji = "🎉"
+description = "Initial project setup"
+bump = "Minor"
+section = "Delivery"
+
+[commit.types.cifix]
+emoji = "💚"
+description = "Fix continuous integration"
+bump = "Patch"
+section = "Delivery"
 
 [commit.types.ci]
-emoji = "🔧"
-description = "Changes to CI/CD configuration"
+emoji = "👷"
+description = "CI/CD pipeline changes"
 bump = "Patch"
-section = "CI/CD"
+section = "Delivery"
+
+[commit.types.release]
+emoji = "🔖"
+description = "Release or version tagging changes"
+bump = "Patch"
+section = "Delivery"
+
+# Security
+
+[commit.types.secure]
+emoji = "🔒️"
+description = "Security fixes or hardening"
+bump = "Patch"
+section = "Security"
+
+[commit.types.secret]
+emoji = "🔐"
+description = "Secrets, keys, or environment credential handling"
+bump = "Patch"
+section = "Security"
+
+[commit.types.auth]
+emoji = "🛂"
+description = "Authentication, authorization, roles, or permissions"
+bump = "Patch"
+section = "Security"
+
+# Dependencies / Config / Tooling
+
+[commit.types.depadd]
+emoji = "➕"
+description = "Add a dependency"
+bump = "Patch"
+section = "Dependencies"
+
+[commit.types.depdel]
+emoji = "➖"
+description = "Remove a dependency"
+bump = "Patch"
+section = "Dependencies"
+
+[commit.types.depup]
+emoji = "⬆️"
+description = "Upgrade a dependency"
+bump = "Patch"
+section = "Dependencies"
+
+[commit.types.depdown]
+emoji = "⬇️"
+description = "Downgrade a dependency"
+bump = "Patch"
+section = "Dependencies"
+
+[commit.types.pin]
+emoji = "📌"
+description = "Pin a dependency version"
+bump = "Patch"
+section = "Dependencies"
+
+[commit.types.config]
+emoji = "🔧"
+description = "Configuration changes"
+bump = "Patch"
+section = "Tooling"
+
+[commit.types.tooling]
+emoji = "🔨"
+description = "Build scripts, developer tooling, or helper automation"
+bump = "Patch"
+section = "Tooling"
+
+# Data / Platform
+
+[commit.types.db]
+emoji = "🗃️"
+description = "Database, schema, or persistence changes"
+bump = "Patch"
+section = "Data"
+
+[commit.types.seed]
+emoji = "🌱"
+description = "Seed or fixture data changes"
+bump = "Patch"
+section = "Data"
+
+[commit.types.metrics]
+emoji = "📈"
+description = "Metrics, telemetry, or analytics"
+bump = "Patch"
+section = "Data"
+
+[commit.types.inspect]
+emoji = "🧐"
+description = "Inspection, tracing, or debugging instrumentation"
+bump = "Patch"
+section = "Data"
+
+# Miscellaneous
+
+[commit.types.i18n]
+emoji = "🌐"
+description = "Localization or internationalization changes"
+bump = "Patch"
+section = "Miscellaneous"
+
+[commit.types.api]
+emoji = "👽️"
+description = "External API integration or contract changes"
+bump = "Patch"
+section = "Integrations"
+
+[commit.types.legal]
+emoji = "📄"
+description = "License or legal text updates"
+bump = "Patch"
+section = "Miscellaneous"
+
+[commit.types.assets]
+emoji = "🍱"
+description = "Static assets or bundled resources"
+bump = "Patch"
+section = "Miscellaneous"
+
+[commit.types.team]
+emoji = "👥"
+description = "Contributor or collaboration metadata"
+bump = "Patch"
+section = "Miscellaneous"
+
+[commit.types.flags]
+emoji = "🚩"
+description = "Feature flags or rollout controls"
+bump = "Patch"
+section = "Features"
+
+[commit.types.logs]
+emoji = "🔊"
+description = "Add or improve logging"
+bump = "Patch"
+section = "Observability"
+
+[commit.types.unclog]
+emoji = "🔇"
+description = "Remove or reduce noisy logging"
+bump = "Patch"
+section = "Observability"
+
+[commit.types.ignore]
+emoji = "🙈"
+description = "Ignore rules such as .gitignore"
+bump = "Patch"
+section = "Tooling"
+
+[commit.types.spike]
+emoji = "⚗️"
+description = "Experimental or spike work"
+bump = "Patch"
+section = "Engineering"
+
+[commit.types.seo]
+emoji = "🔍️"
+description = "SEO improvements"
+bump = "Patch"
+section = "User Experience"
+
+[commit.types.types]
+emoji = "🏷️"
+description = "Type definitions or type system improvements"
+bump = "Patch"
+section = "Engineering"
+
+[commit.types.health]
+emoji = "🩺"
+description = "Healthchecks, readiness, or liveness changes"
+bump = "Patch"
+section = "Observability"
+
+[commit.types.billing]
+emoji = "💸"
+description = "Billing, pricing, or cost-related logic"
+bump = "Patch"
+section = "Business"
+
+# Meta / Maintenance
+
+[commit.types.deadcode]
+emoji = "⚰️"
+description = "Remove dead code that is no longer used"
+bump = "Patch"
+section = "Engineering"
+
+[commit.types.trash]
+emoji = "🗑️"
+description = "Discard obsolete code, files, or temporary artifacts"
+bump = "Patch"
+section = "Engineering"
+
+[commit.types.wip]
+emoji = "🚧"
+description = "Work in progress changes"
+bump = "Patch"
+section = "Engineering"
+
+[commit.types.revert]
+emoji = "⏪️"
+description = "Revert a previous change"
+bump = "Patch"
+section = "Fixes"
+
+[commit.types.merge]
+emoji = "🔀"
+description = "Merge branches or histories"
+bump = "Patch"
+section = "Delivery"
+
+# Optional Fun Tags
+# Uncomment if your team wants culture / humor tags in commit history.
+
+# [commit.types.hack]
+# emoji = "💩"
+# description = "Temporary hack, messy workaround, or intentionally rough code"
+# bump = "Patch"
+# section = "Engineering"
+
+# [commit.types.chaos]
+# emoji = "🍻"
+# description = "Experimental chaotic changes or unserious spike work"
+# bump = "Patch"
+# section = "Engineering"
+
+# [commit.types.mock]
+# emoji = "🤡"
+# description = "Mocks, stubs, fakes, or parody changes"
+# bump = "Patch"
+# section = "Quality"
+
+# [commit.types.easter]
+# emoji = "🥚"
+# description = "Add an easter egg or hidden feature"
+# bump = "Patch"
+# section = "Features"
+
+# [commit.types.trash]
+# emoji = "🗑️"
+# description = "Discard obsolete code, files, or temporary artifacts"
+# bump = "Patch"
+# section = "Engineering"
 
 [commit.scopes]
 mode = "optional"
@@ -77,17 +458,24 @@ output = "CHANGELOG.md"
 format = "markdown"
 
 [changelog.layout]
-group_by = ["type"]
+group_by = ["section"]
 section_order = [
-    "feat",
-    "fix",
-    "docs",
-    "style",
-    "refactor",
-    "perf",
-    "test",
-    "chore",
-    "ci",
+    "Breaking Changes",
+    "Features",
+    "Fixes",
+    "Security",
+    "Engineering",
+    "Dependencies",
+    "Tooling",
+    "Data",
+    "Integrations",
+    "User Experience",
+    "Quality",
+    "Observability",
+    "Documentation",
+    "Delivery",
+    "Business",
+    "Miscellaneous",
 ]
 show_scope = true
 show_empty_sections = false

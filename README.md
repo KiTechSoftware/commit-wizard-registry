@@ -113,20 +113,20 @@ An Angular-style convention enhanced with emoji support for visually distinct co
 
 - `✨ feat` — New feature
 - `🐛 fix` — Bug fix
-- `📚 docs` — Documentation
+- `📝 docs` — Documentation
 - `🎨 style` — Formatting and style
 - `♻️ refactor` — Refactoring
 - `⚡ perf` — Performance
 - `✅ test` — Tests
 - `🔧 chore` — Maintenance
-- `🔧 ci` — CI/CD changes
+- `👷 ci` — CI/CD changes
 
 **Example:**
 
 ```sh
 ✨ feat(auth): add passkeys
 🐛 fix(api): validate payload
-📚 docs(readme): improve examples
+📝 docs(readme): improve examples
 ```
 
 **Configuration:** `gitmoji/config.toml`
