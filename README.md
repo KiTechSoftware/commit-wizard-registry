@@ -156,17 +156,20 @@ cd registry
 Use any convention directly from the command line:
 
 ```bash
-# Default convention
+# Default convention (latest version)
 cw --registry=https://github.com/kitechsoftware/commit-wizard-registry.git commit
 
-# Angular convention
-cw --registry=https://github.com/kitechsoftware/commit-wizard-registry.git --registry-section=angular commit
+# Default convention with specific version
+cw --registry=https://github.com/kitechsoftware/commit-wizard-registry.git --registry-ref v0.1.0 commit
 
-# Minimal convention
-cw --registry=https://github.com/kitechsoftware/commit-wizard-registry.git --registry-section=minimal commit
+# Angular convention with specific version
+cw --registry=https://github.com/kitechsoftware/commit-wizard-registry.git --registry-section=angular --registry-ref v0.1.0 commit
 
-# Gitmoji convention
-cw --registry=https://github.com/kitechsoftware/commit-wizard-registry.git --registry-section=gitmoji commit
+# Minimal convention with specific version
+cw --registry=https://github.com/kitechsoftware/commit-wizard-registry.git --registry-section=minimal --registry-ref v0.1.0 commit
+
+# Gitmoji convention with specific version
+cw --registry=https://github.com/kitechsoftware/commit-wizard-registry.git --registry-section=gitmoji --registry-ref v0.1.0 commit
 ```
 
 ### Via Configuration File (Recommended)
@@ -179,22 +182,24 @@ Create a `.cwizard.toml` (or `cwizard.toml`) file in your project root:
 
 ```toml
 [registry]
-use = "cw"
+use = "cw" # Reference the registry by name (matches the key in [registries])
 
 [registries.cw]
-url = "https://github.com/kitechsoftware/commit-wizard-registry.git"
+url = "https://github.com/kitechsoftware/commit-wizard-registry.git" # URL to the registry repository
+ref = "v0.1.0" # Optional: pin to a specific tag or commit
 ```
 
 **Multiple Registries:**
 
 ```toml
 [registry]
-use = "angular"
-section = "angular"
+use = "cw"
+section = "angular" # Optional: specify section if multiple conventions in the same registry
 
 [registries.cw]
 url = "https://github.com/kitechsoftware/commit-wizard-registry.git"
-sections = ["minimal", "angular", "gitmoji"]
+ref = "v0.1.0"
+sections = ["minimal", "angular", "gitmoji"] # Optional: list available sections for reference
 ```
 
 Switch between conventions by changing the `section` field:
