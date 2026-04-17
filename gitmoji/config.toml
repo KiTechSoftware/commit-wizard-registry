@@ -84,6 +84,18 @@ description = "Validation and defensive checks"
 bump = "Patch"
 section = "Engineering"
 
+[commit.types.offline]
+emoji = "✈️"
+description = "Improve offline support"
+bump = "Patch"
+section = "Engineering"
+
+[commit.types.compat]
+emoji = "🦖"
+description = "Add backwards compatibility"
+bump = "Patch"
+section = "Engineering"
+
 # Documentation / Text
 
 [commit.types.docs]
@@ -130,6 +142,12 @@ description = "Accessibility improvements"
 bump = "Patch"
 section = "User Experience"
 
+[commit.types.ux]
+emoji = "🚸"
+description = "Improve user experience or usability"
+bump = "Patch"
+section = "User Experience"
+
 [commit.types.motion]
 emoji = "💫"
 description = "Animations or transitions"
@@ -167,6 +185,12 @@ emoji = "🥅"
 description = "Error handling improvements"
 bump = "Patch"
 section = "Quality"
+
+[commit.types.patch]
+emoji = "🩹"
+description = "Simple fix for a non-critical issue"
+bump = "Patch"
+section = "Fixes"
 
 # Delivery
 
@@ -252,6 +276,12 @@ description = "Pin a dependency version"
 bump = "Patch"
 section = "Dependencies"
 
+[commit.types.pkg]
+emoji = "📦️"
+description = "Add or update compiled files or packages"
+bump = "Patch"
+section = "Dependencies"
+
 [commit.types.config]
 emoji = "🔧"
 description = "Configuration changes"
@@ -261,6 +291,12 @@ section = "Tooling"
 [commit.types.tooling]
 emoji = "🔨"
 description = "Build scripts, developer tooling, or helper automation"
+bump = "Patch"
+section = "Tooling"
+
+[commit.types.dx]
+emoji = "🧑‍💻"
+description = "Improve developer experience"
 bump = "Patch"
 section = "Tooling"
 
@@ -373,6 +409,12 @@ section = "Observability"
 [commit.types.billing]
 emoji = "💸"
 description = "Billing, pricing, or cost-related logic"
+bump = "Patch"
+section = "Business"
+
+[commit.types.biz]
+emoji = "👔"
+description = "Add or update business logic"
 bump = "Patch"
 section = "Business"
 
