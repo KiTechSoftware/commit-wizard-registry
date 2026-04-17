@@ -156,6 +156,9 @@ cd registry
 Use any convention directly from the command line:
 
 ```bash
+# Default convention
+cw --registry=https://github.com/kitechsoftware/commit-wizard-registry.git commit
+
 # Angular convention
 cw --registry=https://github.com/kitechsoftware/commit-wizard-registry.git --registry-section=angular commit
 
@@ -172,15 +175,14 @@ Create a `.cwizard.toml` (or `cwizard.toml`) file in your project root:
 
 > This is also supported in a global configuration file for user-level defaults.
 
-**Single Registry:**
+**Single Registry or Root Config:**
 
 ```toml
 [registry]
-use = "angular"
+use = "cw"
 
-[registries.angular]
+[registries.cw]
 url = "https://github.com/kitechsoftware/commit-wizard-registry.git"
-section = "angular"
 ```
 
 **Multiple Registries:**
@@ -188,25 +190,19 @@ section = "angular"
 ```toml
 [registry]
 use = "angular"
-
-[registries.minimal]
-url = "https://github.com/kitechsoftware/commit-wizard-registry.git"
-section = "minimal"
-
-[registries.angular]
-url = "https://github.com/kitechsoftware/commit-wizard-registry.git"
 section = "angular"
 
-[registries.gitmoji]
+[registries.cw]
 url = "https://github.com/kitechsoftware/commit-wizard-registry.git"
-section = "gitmoji"
+sections = ["minimal", "angular", "gitmoji"]
 ```
 
-Switch between conventions by changing the `use` field:
+Switch between conventions by changing the `section` field:
 
 ```toml
 [registry]
-use = "minimal"  # Switch to minimal convention
+use = "cw"
+section = "gitmoji"
 ```
 
 ## Creating a Custom Convention
