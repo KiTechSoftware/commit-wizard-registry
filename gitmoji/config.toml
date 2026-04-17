@@ -408,38 +408,29 @@ description = "Merge branches or histories"
 bump = "Patch"
 section = "Delivery"
 
-# Optional Fun Tags
-# Uncomment if your team wants culture / humor tags in commit history.
+[commit.types.hack]
+emoji = "💩"
+description = "Temporary hack, messy workaround, or intentionally rough code"
+bump = "Patch"
+section = "Engineering"
 
-# [commit.types.hack]
-# emoji = "💩"
-# description = "Temporary hack, messy workaround, or intentionally rough code"
-# bump = "Patch"
-# section = "Engineering"
+[commit.types.chaos]
+emoji = "🍻"
+description = "Experimental chaotic changes or unserious spike work"
+bump = "Patch"
+section = "Engineering"
 
-# [commit.types.chaos]
-# emoji = "🍻"
-# description = "Experimental chaotic changes or unserious spike work"
-# bump = "Patch"
-# section = "Engineering"
+[commit.types.mock]
+emoji = "🤡"
+description = "Mocks, stubs, fakes, or parody changes"
+bump = "Patch"
+section = "Quality"
 
-# [commit.types.mock]
-# emoji = "🤡"
-# description = "Mocks, stubs, fakes, or parody changes"
-# bump = "Patch"
-# section = "Quality"
-
-# [commit.types.easter]
-# emoji = "🥚"
-# description = "Add an easter egg or hidden feature"
-# bump = "Patch"
-# section = "Features"
-
-# [commit.types.trash]
-# emoji = "🗑️"
-# description = "Discard obsolete code, files, or temporary artifacts"
-# bump = "Patch"
-# section = "Engineering"
+[commit.types.easter]
+emoji = "🥚"
+description = "Add an easter egg or hidden feature"
+bump = "Patch"
+section = "Features"
 
 [commit.scopes]
 mode = "optional"
